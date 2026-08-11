@@ -1,0 +1,31 @@
+﻿Location_ID,City,State,Latitude,Longitude,Zone
+101,Mumbai,Maharashtra,19.076,72.8777,West
+102,Pune,Maharashtra,18.5204,73.8567,West
+103,Nashik,Maharashtra,19.9975,73.7898,West
+104,Nagpur,Maharashtra,21.1458,79.0882,Central
+105,Delhi,Delhi,28.6139,77.209,North
+106,Bengaluru,Karnataka,12.9716,77.5946,South
+107,Hyderabad,Telangana,17.385,78.4867,South
+108,Chennai,Tamil Nadu,13.0827,80.2707,South
+109,Kolkata,West Bengal,22.5726,88.3639,East
+110,Ahmedabad,Gujarat,23.0225,72.5714,West
+111,Jaipur,Rajasthan,26.9124,75.7873,North
+112,Lucknow,Uttar Pradesh,26.8467,80.9462,North
+113,Bhopal,Madhya Pradesh,23.2599,77.4126,Central
+114,Indore,Madhya Pradesh,22.7196,75.8577,Central
+115,Surat,Gujarat,21.1702,72.8311,West
+116,Vadodara,Gujarat,22.3072,73.1812,West
+117,Kochi,Kerala,9.9312,76.2673,South
+118,Thiruvananthapuram,Kerala,8.5241,76.9366,South
+119,Visakhapatnam,Andhra Pradesh,17.6868,83.2185,South
+120,Vijayawada,Andhra Pradesh,16.5062,80.648,South
+121,Chandigarh,Chandigarh,30.7333,76.7794,North
+122,Patna,Bihar,25.5941,85.1376,East
+123,Bhubaneswar,Odisha,20.2961,85.8245,East
+124,Guwahati,Assam,26.1445,91.7362,North-East
+125,Ranchi,Jharkhand,23.3441,85.3096,East
+126,Raipur,Chhattisgarh,21.2514,81.6296,Central
+127,Dehradun,Uttarakhand,30.3165,78.0322,North
+128,Srinagar,Jammu & Kashmir,34.0837,74.7973,North
+129,Jammu,Jammu & Kashmir,32.7266,74.857,North
+130,Goa (Panaji),Goa,15.4909,73.8278,West
